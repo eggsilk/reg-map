@@ -1,13 +1,6 @@
 {
-  "run": "2026-12-10T22:12:23",
-  "new_findings": [
-    {
-      "type": "page_item",
-      "page": "ec-cbam-news",
-      "label": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement",
-      "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en"
-    }
-  ],
+  "run": "2026-12-15T01:02:37",
+  "new_findings": [],
   "total_findings": 80,
   "errors": [
     "[consolidations] eu-2023-956: overview fetch failed (RuntimeError: blocked or empty response (0 bytes))",
