@@ -1,7 +1,20 @@
 {
-  "run": "2026-12-17T12:40:00",
-  "new_findings": [],
-  "total_findings": 80,
+  "run": "2026-12-21T14:39:28",
+  "new_findings": [
+    {
+      "type": "page_item",
+      "page": "ec-cbam-news",
+      "label": "Operator’s emissions report template now available",
+      "url": "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en"
+    },
+    {
+      "type": "page_item",
+      "page": "ec-cbam-news",
+      "label": "Carbon price deduction: avoiding double payment under CBAM",
+      "url": "https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-15_en"
+    }
+  ],
+  "total_findings": 82,
   "errors": [
     "[consolidations] eu-2023-956: overview fetch failed (RuntimeError: blocked or empty response (0 bytes))",
     "[consolidations] eu-2025-2551: overview fetch failed (RuntimeError: blocked or empty response (0 bytes))",
