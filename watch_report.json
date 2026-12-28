@@ -1,13 +1,6 @@
 {
-  "run": "2026-12-24T13:31:07",
-  "new_findings": [
-    {
-      "type": "page_item",
-      "page": "ec-cbam-news",
-      "label": "The European Commission reminds declarants that the CBAM Transitional Declarant Portal will close on 4 January 2027",
-      "url": "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en"
-    }
-  ],
+  "run": "2026-12-28T15:56:28",
+  "new_findings": [],
   "total_findings": 83,
   "errors": [
     "[consolidations] eu-2023-956: overview fetch failed (RuntimeError: blocked or empty response (0 bytes))",
